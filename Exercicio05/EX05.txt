@@ -1,0 +1,5 @@
+Ex 05:
+
+No relatorio, explique por que a divisao em metodos melhora a organizacao e o que caracteriza a sobrecarga utilizada.
+
+Dividi o código em métodos para separar as tarefas e facilitar a leitura. Na classe Validador, usei a sobrecarga com dois métodos chamados verificarCodigo: um recebe um código e retorna verdadeiro ou falso; o outro recebe um array de códigos e retorna os resultados de cada verificação.

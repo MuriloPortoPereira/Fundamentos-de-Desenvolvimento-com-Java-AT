@@ -1,0 +1,7 @@
+/out/
+**/out/
+*.class
+.idea/workspace.xml
+
+# Video hosted separately
+*.mkv

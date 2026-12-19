@@ -1,0 +1,12 @@
+Ex 01:
+
+1. Registre no relatorio os comandos usados para compilar e executar o programa pelo terminal.
+
+javac PetShopSistema.java
+java PetShopSistema
+
+2. Escreva um pequeno paragrafo tecnico explicando por que um programa Java compilado pode ser executado em sistemas operacionais diferentes, desde que exista uma JVM compativel, mencionando bytecode e JVM.
+
+O comando javac transforma o código Java em bytecode, que fica salvo nos arquivos .class. 
+Esse bytecode pode rodar em sistemas diferentes quando eles tem uma JVM compativel (Motor que faz o programa funcionar). 
+A JVM lê o bytecode e ajuda o programa a funcionar no sistema.

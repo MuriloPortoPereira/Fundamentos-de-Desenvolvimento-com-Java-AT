@@ -1,0 +1,61 @@
+[ {
+  "tipo" : "ESTETICA",
+  "nome" : "Banho e tosa",
+  "descricao" : "Banho Completo com tosa",
+  "anoCriacao" : 2023,
+  "codigo" : "1245145414",
+  "duracaoMinutos" : 60,
+  "maxVagas" : 4,
+  "duracaoDiaria" : 0,
+  "maxConjuntoCanil" : 0,
+  "distanciaKm" : 0,
+  "intervaloRetornoDias" : 0
+}, {
+  "tipo" : "HOSPEDAGEM",
+  "nome" : "Caotel 'Hotel'",
+  "descricao" : "Diaria com 3 refeicoes",
+  "anoCriacao" : 2025,
+  "codigo" : "231565444",
+  "duracaoMinutos" : 0,
+  "maxVagas" : 0,
+  "duracaoDiaria" : 15,
+  "maxConjuntoCanil" : 3,
+  "distanciaKm" : 0,
+  "intervaloRetornoDias" : 0
+}, {
+  "tipo" : "OUTRO",
+  "nome" : "Transporte",
+  "descricao" : "Leva e traz",
+  "anoCriacao" : 2022,
+  "codigo" : "45612411",
+  "duracaoMinutos" : 0,
+  "maxVagas" : 0,
+  "duracaoDiaria" : 0,
+  "maxConjuntoCanil" : 0,
+  "distanciaKm" : 10,
+  "intervaloRetornoDias" : 0
+}, {
+  "tipo" : "VETERINARIO",
+  "nome" : "Vacina Raiva",
+  "descricao" : "Labovet - Com antirrabica inativada - Caes e gatos",
+  "anoCriacao" : 2020,
+  "codigo" : "123124564",
+  "duracaoMinutos" : 0,
+  "maxVagas" : 0,
+  "duracaoDiaria" : 0,
+  "maxConjuntoCanil" : 0,
+  "distanciaKm" : 0,
+  "intervaloRetornoDias" : 30
+}, {
+  "tipo" : "ESTETICA",
+  "nome" : "Tosa de teste",
+  "descricao" : "Servico criado para teste",
+  "anoCriacao" : 2024,
+  "codigo" : "TESTE02",
+  "duracaoMinutos" : 45,
+  "maxVagas" : 2,
+  "duracaoDiaria" : 0,
+  "maxConjuntoCanil" : 0,
+  "distanciaKm" : 0,
+  "intervaloRetornoDias" : 0
+} ]

@@ -1,0 +1,5 @@
+Ex 12:
+
+No relatorio, explique por que lambdas sao adequadas para filtros e qual a utilidade do pattern matching.
+
+As lambdas ajudam a filtrar serviços por uma condição, como buscar apenas hospedagens. O pattern matching identifica o tipo do serviço em destaque e permite mostrar uma mensagem adequada.

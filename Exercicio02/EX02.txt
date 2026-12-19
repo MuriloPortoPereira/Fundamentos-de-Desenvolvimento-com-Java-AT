@@ -1,0 +1,14 @@
+Ex 02:
+Registre pelo menos duas expressoes do JShell com tipos primitivos diferentes e os resultados obtidos.
+R:
+
+double valorPorBanho = 45.00;
+int quantidadePets = 2;
+double taxaExtra = 10.00;
+double subtotal = valorPorBanho * quantidadePets;
+double total = subtotal + taxaExtra;
+boolean desconto = quantidadePets >= 3;
+if (desconto) {
+    total *= 0.90;
+}
+System.out.printf("Total estimado: R$ %.2f%n", total);

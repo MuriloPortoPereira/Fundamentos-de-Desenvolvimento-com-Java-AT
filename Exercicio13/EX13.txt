@@ -1,0 +1,17 @@
+Ex 13:
+
+Registre uma decisao de design da integracao apoiada por IA, incluindo a duvida apresentada, a sugestao recebida, sua decisao e a justificativa. Registre sua propria decisao e justificativa; nao apresente sugestoes da IA como se fossem decisoes automaticas.
+
+Duvida apresentada: Na integração, fiquei em dúvida se mantinha a execução antiga do Ex 12 e criava outra classe para o menu.
+
+Sugestao da IA: Manter o Ex 12 como estava e usar o CadastroServico copiado para o Ex 13 como classe principal do menu.
+
+Minha decisao: Decidi manter o Ex 12 sem alterações e transformar o CadastroServico do Ex 13 em um menu.
+
+Justificativa: Assim, o Ex 12 continua mostrando as funções em sequência, e o Ex 13 permite escolher o que executar. Os dois exercícios ficam disponíveis para consultar e usam as mesmas classes do sistema.
+
+Conclusao tecnica:
+
+1. Mantive os serviços em uma única lista de Servico. Ela pode guardar os diferentes tipos de serviço, e o menu usa essa lista para listar, filtrar e consultar os totais. 
+
+2. Escolhi do-while para repetir o menu até a opção de sair e switch para chamar a funcionalidade escolhida. Com isso, o fluxo fica simples de acompanhar.

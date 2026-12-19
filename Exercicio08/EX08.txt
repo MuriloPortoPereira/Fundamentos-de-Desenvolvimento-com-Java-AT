@@ -1,0 +1,5 @@
+Ex 08:
+
+No relatorio, explique por que usar uma interface e mais adequado do que repetir estruturas de decisao.
+
+Usei a interface Agendavel para colocar serviços diferentes na mesma lista e chamar estarDisponivel() do mesmo jeito. Cada classe aplica sua própria regra, sem precisar de vários ifs para verificar o tipo do serviço.
